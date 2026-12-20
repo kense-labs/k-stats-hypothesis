@@ -13,5 +13,11 @@ fn main() {
     let bad = stats_hypothesis::test_statistic(flat[..], 4.0, 2.0);
     assert(!bad.ok && bad.rc == 2);
     assert(stats_hypothesis::hypothesis_diagnostic(bad.rc) == "zero sample variance");
+
+    let s1 = [1.0];
+    let b1 = stats_hypothesis::test_statistic(s1[..], 0.0, 2.0);
+    assert(!b1.ok && b1.rc == 1);
+    assert(stats_hypothesis::hypothesis_diagnostic(0) == "ok");
+    assert(stats_hypothesis::hypothesis_diagnostic(1) == "need at least 2 observations and positive critical value");
     print("E2E OK");
 }
