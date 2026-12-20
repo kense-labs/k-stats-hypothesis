@@ -1,4 +1,4 @@
-namespace core;
+namespace stats_hypothesis_core;
 
 import std;
 import math;

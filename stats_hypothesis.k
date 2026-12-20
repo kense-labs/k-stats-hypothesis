@@ -2,7 +2,7 @@ namespace stats_hypothesis;
 
 import std;
 import math;
-import .internal.core;
+import .internal.stats_hypothesis_core;
 
 struct TTestResult {
     ok:          bool = false,
@@ -25,7 +25,7 @@ fn test_statistic(xs: const f64[:], mu0: f64, crit: f64) -> TTestResult {
     }
     var mean = 0.0;
     var s2 = 0.0;
-    core::sample_stats(xs, n, mean, s2);
+    stats_hypothesis_core::sample_stats(xs, n, mean, s2);
     if s2 <= 1.0e-14 {
         return TTestResult { ok: false, rc: 2, df: n - 1, .. };
     }
