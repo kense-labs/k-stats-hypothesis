@@ -1,6 +1,6 @@
 # k-stats-hypothesis
 
-K1650 · 假设检验 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1650 · 假设检验 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 单样本 Student t 检验统计量计算，输出 t 值、自由度与基于临界值显著性判定，拒绝零方差样本。
 
@@ -11,7 +11,7 @@ K1650 · 假设检验 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import stats_hypothesis;`：
 
 ```sh
-k add kense-labs/k-stats-hypothesis --version "^0.1.0"
+k add kense-labs/k-stats-hypothesis --version "^0.1.1"
 k lock
 k audit
 ```
