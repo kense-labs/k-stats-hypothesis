@@ -12,13 +12,13 @@ struct TTestResult {
     reject_null: bool = false,
 }
 
-fn hypothesis_diagnostic(rc: i64) -> const u8[:] {
+inline fn hypothesis_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "need at least 2 observations and positive critical value"; }
     return "zero sample variance";
 }
 
-fn test_statistic(xs: const f64[:], mu0: f64, crit: f64) -> TTestResult {
+inline fn test_statistic(xs: const f64[:], mu0: f64, crit: f64) -> TTestResult {
     let n = xs.len;
     if n < 2 || crit <= 0.0 {
         return TTestResult { ok: false, rc: 1, .. };
